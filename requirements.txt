@@ -1,0 +1,12 @@
+# Core
+torch
+transformers
+datasets
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+
+# Optional: only needed if you enable experiment tracking
+# wandb
